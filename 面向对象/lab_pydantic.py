@@ -69,7 +69,3 @@ def list_books(
         "page": page,
         "page_size": page_size,
     }
-
-
-# !/usr/bin/python3
-
