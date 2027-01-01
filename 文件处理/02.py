@@ -14,3 +14,8 @@ d = ["inscend","base"]
 f.writelines(d)s
 print(f)
 f.close()
+
+f = open("text.txt","w",encoding="UTF-8")
+f.write("descend")
+print(f)
+f.close()
